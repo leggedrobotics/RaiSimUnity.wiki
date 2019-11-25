@@ -7,8 +7,8 @@ The following sections introduces how to develop RaiSimUnity from source on Linu
 Unity Hub is a management tool for Unity Projects and installation. See [this](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) for more details about Unity Hub.
 
 1. Get Unity Hub. Unity Hub 2.0.0 for Linux is available on [here](https://forum.unity.com/threads/unity-hub-v2-0-0-release.677485/)
-2. Once you download Unity Hub, download appropriate version of Unity. RaiSimUnity currently uses Unity 2019.2.9.
-    - If you cannot find 2019.2.9 from Unity Hub, go to [download archive](https://unity3d.com/get-unity/download/archive) and get 2019.2.9. 
+2. Once you download Unity Hub, download appropriate version of Unity. RaiSimUnity currently uses Unity 2019.2.13.
+    - If you cannot find 2019.2.13 from Unity Hub, go to [download archive](https://unity3d.com/get-unity/download/archive) and get 2019.2.9. 
 3. Add RaiSimUnity project 
 
 ## Rider IDE (optional)
