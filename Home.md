@@ -1,8 +1,8 @@
 Welcome to the raisimUnity wiki!
 
-# About 
-
 ![RaiSimUnity](img/raisimunityanymal.gif)
+
+# About 
 
 ## What is RaiSim?
 
