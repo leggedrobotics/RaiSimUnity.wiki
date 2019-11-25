@@ -11,7 +11,7 @@ Unity Hub is a management tool for Unity Projects and installation. See [this](h
     ![Unity Hub - Install Unity](img/unityhub1.png)
 3. Add RaiSimUnity project by adding a directory contains source code. (see [this](installataion) for getting source code)
 ![Unity Hub - Add Project](img/unityhub2.png)
-4. Open RaiSimUnity project and open ```Assets/Scenes/RaiSimUnityScene```)
+4. Open RaiSimUnity project and open ```Assets/Scenes/RaiSimUnityScene```
 ![Unity Hub - Open Project](img/unityhub3.png)
 
 Now you can develop and build RaiSimUnity project.
