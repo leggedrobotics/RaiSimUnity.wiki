@@ -9,7 +9,7 @@ Welcome to the raisimUnity wiki!
 > It features an efficient implementation of recursive algorithms for articulated system dynamics (Recursive Newton-Euler and Composite Rigid Body Algorithm). 
 > RaisimLib is an exported cmake package of raisim.
 
-Please see [raisimLib](https://github.com/leggedrobotics/raisimLib) for more details about RaiSim.
+Please see [RaiSimLib](https://github.com/leggedrobotics/raisimLib) for more details about RaiSim.
 
 ## What is RaiSimUnity?
 
