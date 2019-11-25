@@ -1,3 +1,4 @@
 # User Guide
-- Installation
+
+- [Installation](installation)
 - Develop RaiSimUnity
