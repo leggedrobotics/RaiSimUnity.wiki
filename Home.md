@@ -16,7 +16,3 @@ Please see [raisimLib](https://github.com/leggedrobotics/raisimLib) for more det
 RaiSimUnity is visualier for RaiSim based on Unity. It is a TCP client of RaiSimServer. 
 
 See [README](https://github.com/leggedrobotics/RaiSimUnity) for more details.
-
-# Author
-- Dongho Kang (Robotic Systems Lab, ETH)
-- Jemin Hwangbo (Robotic Systems Lab, ETH)
