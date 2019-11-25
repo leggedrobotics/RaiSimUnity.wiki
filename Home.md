@@ -1,4 +1,4 @@
-Welcome to the raisimUnity wiki!
+Welcome to the RaiSimUnity wiki!
 
 ![RaiSimUnity](img/raisimunityanymal.gif)
 
