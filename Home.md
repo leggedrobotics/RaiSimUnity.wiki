@@ -2,6 +2,8 @@ Welcome to the raisimUnity wiki!
 
 # About 
 
+![RaiSimUnity](img/raisimunityanymal.gif)
+
 ## What is RaiSim?
 
 > Raisim is a physics engine for rigid-body dynamics simulation. 
