@@ -1,18 +1,19 @@
-# Developing RaiSimUnity
+# Developing
 
-The following sections are introducing how to develop RaiSimUnity from source on Linux (Ubuntu 18.04 LTS).
+The following sections introduces how to develop RaiSimUnity from source on Linux (Ubuntu 18.04 LTS).
 
+## Unity Hub and Unity Editor
 
-## UnityHub and Unity Editor
+Unity Hub is a management tool for Unity Projects and installation. See [this](https://docs.unity3d.com/Manual/GettingStartedInstallingHub.html) for more details about Unity Hub.
 
-Unity Hub and Unity Editor (linux version is available on [here](https://forum.unity.com/threads/unity-hub-v-1-6-0-is-now-available.640792/))
+1. Get Unity Hub. Unity Hub 2.0.0 for Linux is available on [here](https://forum.unity.com/threads/unity-hub-v2-0-0-release.677485/)
+2. Once you download Unity Hub, download appropriate version of Unity. RaiSimUnity currently uses Unity 2019.2.9.
+    - If you cannot find 2019.2.9 from Unity Hub, go to [download archive](https://unity3d.com/get-unity/download/archive) and get 2019.2.9. 
+3. Add RaiSimUnity project 
 
+## Rider IDE (optional)
 
-## Rider IDE
-
-Here we introduce how your workflow can be integrated with [JetBrains Rider IDE](https://www.jetbrains.com/rider/).
-
-### Steps
+We strongly recommend to use [JetBrains Rider IDE](https://www.jetbrains.com/rider/) to edit and debug scripts. 
 
 1. Create an Unity Project on Unity Editor
     - you can set your default editor on Edit > Preference > External Tools > External Script Editor
@@ -23,7 +24,7 @@ Here we introduce how your workflow can be integrated with [JetBrains Rider IDE]
 5. Edit your C# script by open the script. (will automatically redirect to Rider)
 6. Write your code, run and debug. 
 
-### Debug ing
+### Debugging
 
 1. run debug on Rider by pushing debug button. 
 2. start application by pushing start button on Rider.

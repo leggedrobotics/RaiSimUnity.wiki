@@ -30,3 +30,4 @@ $ git lfs pull origin
 ```
 
 2. Check every resources are properly downloaded by git-lfs. You should see texture JPEG files properly in ```Assets/Resources/texture/cc0/``` directory.
+ 
