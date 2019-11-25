@@ -1,8 +1,17 @@
-There are free web sources for creating materials:
+There are free web sources for realistic textures you can use:
 
 - https://cc0textures.com/
+- https://freepbr.com/
 
-## How to create new material 
+# How to create a new Unity material 
+
+## Prerequisite 
+
+- Unity Editor
+- Texture images 
+- [Gimp](https://www.gimp.org/) or Photoshop (optional)
+
+## Steps
 
 1. Download texture files from web sources.
 2. Create a material from Unity Editor 
