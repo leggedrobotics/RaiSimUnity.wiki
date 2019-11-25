@@ -1,6 +1,4 @@
-# Developing
-
-The following sections introduces how to develop RaiSimUnity from source on Linux (Ubuntu 18.04 LTS).
+The following sections introduces how to develop RaiSimUnity on Linux (Ubuntu 18.04 LTS).
 
 ## Unity Hub and Unity Editor
 
