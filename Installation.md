@@ -4,6 +4,8 @@ You can download the latest builds of RaiSimUnity for Linux (tested on Ubuntu 18
 
 # Getting source codes
 
+If you want to edit and build RaiSimUnity by your own, you can get source code as follows:
+
 ## Prerequisite 
 
 1. Install [git](https://git-scm.com/) by 
