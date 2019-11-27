@@ -24,4 +24,4 @@ See [README](https://github.com/leggedrobotics/RaiSimUnity) for more details.
 RaiSimUnity is developed by researchers of [ETH Robotics Systems Lab](https://rsl.ethz.ch/) (Prof. Dr. Marco Hutter).
 
 - Dongho Kang (Robotic Systems Lab, ETH)
-- Jemin Hwangbo (Robotic Systems Lab, ETH)
+- Dr. Jemin Hwangbo (Robotic Systems Lab, ETH)
