@@ -27,3 +27,7 @@ There are free web sources for realistic textures you can use:
     - In the image editing tool, add inversed roughness map to metallic map file (met.jpg) as a alpha channel: see [this](https://graphicdesign.stackexchange.com/questions/8397/gimp-using-an-image-as-the-transparency-layer-of-another-image) for gimp.
     - Save new image as a png file.
     - Add image to ```Metallic```.
+
+## More examples
+
+See [UnityMaterialExamples](https://github.com/eastskykang/UnityMaterialExamples) for more Unity material examples.
